@@ -35,8 +35,9 @@ dl_ver() {
     dl $ver $lshafile darwin amd64
     dl $ver $lshafile darwin arm64
     dl $ver $lshafile linux amd64
+    dl $ver $lshafile linux arm64
     dl $ver $lshafile solaris amd64
     dl $ver $lshafile windows amd64 zip
 }
 
-dl_ver ${1:-0.10.3}
+dl_ver ${1:-0.14.1}
