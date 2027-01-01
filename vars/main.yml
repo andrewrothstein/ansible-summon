@@ -1,7 +1,7 @@
 ---
 # vars file for summon
-summon_os: '{{ ansible_system | lower }}'
-summon_arch: '{{ summon_arch_map[ansible_architecture] }}'
+summon_os: '{{ ansible_facts["system"] | lower }}'
+summon_arch: '{{ summon_arch_map[ansible_facts["architecture"]] }}'
 summon_platform: '{{ summon_os }}-{{ summon_arch }}'
 summon_archive: summon-{{ summon_platform }}.{{ summon_archivetype | default("tar.gz") }}
 summon_tmp_archive: /tmp/{{ summon_archive }}
